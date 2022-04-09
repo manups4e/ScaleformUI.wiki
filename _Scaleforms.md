@@ -1,0 +1,1 @@
+In this section i will explain how to handle the in-game scaleforms via the available API

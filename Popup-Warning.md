@@ -18,6 +18,7 @@ C#
 ShowWarning(string title, string subtitle, string prompt = "", string errorMsg = "", WarningPopupType type = WarningPopupType.Classic)
 ShowWarningWithButtons(string title, string subtitle, string prompt, List<InstructionalButton> buttons, string errorMsg = "", WarningPopupType type = WarningPopupType.Classic)
 UpdateWarning(string title, string subtitle, string prompt = "", string errorMsg = "", WarningPopupType type = WarningPopupType.Classic)
+Dispose() // used to stop showing the Warning
 OnButtonPressed (InstructionalButton button) // this is an event called if one of the instructional buttons available are pressed while the warning is showing
 ```
 Lua:
@@ -25,5 +26,6 @@ Lua:
 ShowWarning(title, subtitle, prompt, errorMsg, warningType)
 ShowWarningWithButtons(title, subtitle, prompt, buttons, errorMsg, warningType)
 UpdateWarning(title, subtitle, prompt, errorMsg, warningType)
+Dispose() -- used to stop showing the Warning
 OnButtonPressed = function(button) end -- function called if one of the instructional buttons available are pressed while the warning is showing
 ```

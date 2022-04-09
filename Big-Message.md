@@ -3,7 +3,7 @@
 the Big Message feature is located in  
 C#:  
 ```c#
-BigMessageThread.MessageInstance
+ScaleformUI.BigMessageInstance
 ```  
 Lua:  
 ```lua

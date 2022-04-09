@@ -1,1 +1,0 @@
-In this sub-index i'll explain how to use the in-game scaleform handlers available in the API

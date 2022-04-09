@@ -3,7 +3,7 @@
 ## Markers
 ![image](https://user-images.githubusercontent.com/4005518/162584296-72fb5a66-49af-42e6-92b6-55e7ee726b5b.png)
 
-Markers are quite easy to handle, you create a marker and draw it.. the neat thing is that you won't need to use complex ways to get if the player is inside the marker or near it.. the API will tell you straight away.
+Markers are quite easy to handle, you create a marker and draw it.. the neat thing is that you won't need to use complex ways to get if the player is inside the marker or near it.. the API will tell you straight away with no big natives involving.. just simple old plain Math.
 
 called via:  
 C#:

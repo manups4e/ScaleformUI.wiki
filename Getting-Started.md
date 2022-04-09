@@ -35,6 +35,20 @@ I personally suggest the **second option** for 2 main reasons: the first is that
 ---
 
 **Now for the fun part.**
-## How do i make a menu?
-### C#
-### Lua
+## How do i make a menu?  
+
+You can create a menu by using the UIMenu class, this is the main class that handles the menu and all the items the menu contains. UIMenu is also the same for the sub-menus, the menus that are inside the same menu.  
+Once the menu is declared you need to add items to it, there are different types of items, 
+* UIMenuItem
+* UIMenuListItem
+* UIMenuDynamicListItem
+* UIMenuCheckboxItem
+* UIMenuSliderItem
+* UIMenuProgressItem
+* UIMenuSeparatorItem
+* UIMenuStatsItem
+
+Each item has its own features but all of them are an inheritance of UIMenuItem, the basic item where all begins.  
+The menu doesn't stop with the **items**. Each item can define a number of **Panels** that will be displayed below or besides the menu.
+And along with the items, the menu can contain **windows** like the Mom and Dad window, or the Statistics window!  
+How the items, the panels and the windows interact with the menu we'll see it in the related pages of the wiki, but if you're impatient you can go check the example menus! They contain almost all the features and a showcase of how all the items are coded to work in the menu and its submenus! ☕

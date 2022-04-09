@@ -28,9 +28,10 @@ Simply use the reference in the project and on compilation it should copy the dl
 ### Lua
 There are 2 ways you can use the ScaleformUI.lua library.
 1. First option: Place your ScaleformUI.lua in each resource that uses it and start it before any other client file.
-2. Second option: Leave it in its own ScaleformUI resource and start it before the other resources. When you want to use it in any resource simply add `"@ScaleformUI/ScaleformUI.lua",` in the resource manifest in the client_scripts section before anything else.
+2. Second option: Leave it in its own ScaleformUI resource and start it before the other resources. When you want to use it in any resource simply add `"@ScaleformUI/ScaleformUI.lua",` in the resource manifest in the client_scripts section before anything else.  
 
-I personally suggest the second option for 2 main reasons: the first is that whenever you need to update the API you do it only once in its own resource, the second reason is that this way you don't risk to have multiple instances of the API at the same time for each script.. less memory used, happy players, happy scripter, happy me! 🥳🥳
+I personally suggest the **second option** for 2 main reasons: the first is that whenever you need to update the API you do it only once in its own resource, the second reason is that this way you don't risk to have multiple instances of the API at the same time for each script.. less memory used, happy players, happy scripter, happy me! 🥳🥳
+
 ---
 
 **Now for the fun part.**

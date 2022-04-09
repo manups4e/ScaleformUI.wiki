@@ -1,4 +1,4 @@
-### The API gives you two important HUD features: Markers and Notifications.
+**The API gives you two important HUD features: Markers and Notifications.**
 ***
 ## Markers
 ![image](https://user-images.githubusercontent.com/4005518/162584296-72fb5a66-49af-42e6-92b6-55e7ee726b5b.png)

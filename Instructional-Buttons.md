@@ -53,7 +53,7 @@ Scaleforms.InstructionalButtons:SetInstructionalButtons(buttons)
 The InstructionalButton can be filtered, setting 1 or more controls for controller / keyboard separately and can handle InputGroups, using the padcheck the control selected will be shown only if the player is using one of the 2 input methods.
 ***
 
-Back to the Instructional Buttons let's see what this baby can do:
+Back to the Instructional Buttons let's see what this baby can do:  
 C#:
 ```c#
 Enabled // true / false, if enabled, will show the instructional buttons right away.

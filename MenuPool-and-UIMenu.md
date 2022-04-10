@@ -182,3 +182,9 @@ OnPercentagePanelChanged = function(oldmenu, newmenu, change) -- called when a U
 OnGridPanelChanged = function(oldmenu, newmenu, change) -- called when a UIMenuGridPanel is interacted with
 ```
 Note that this are some of the UIMenu function working atm and they can be changed / added / removed in any moment due to development needs!
+
+## Description
+![image](https://user-images.githubusercontent.com/4005518/162612416-63b1a6f8-e74f-4ed6-8ac2-39c5b0cadd46.png)  
+The menu will show a description for each item that has one, the description is bounded to the selected item and will change when you select a different item.  
+It supports emojis, blips, and input icons.
+

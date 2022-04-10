@@ -4,7 +4,7 @@
 ScaleformUI is a scaleform based library that helps you quickly and easily build Rockstar-like menus and pausemenus, handle notifications, markers, and use some of the most used in-game scaleforms as well.
 
 ## Where do I begin?
-Take a look at our Getting Started page.
+Take a look at our [Getting Started](https://github.com/manups4e/ScaleformUI/wiki/Getting-Started) page.
 
 ## Features
 * Support for simple buttons, checkboxes and lists.

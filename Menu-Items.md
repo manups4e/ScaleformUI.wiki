@@ -1,5 +1,5 @@
 Each menu you'll make will have these items, they're one of the main part of the menu building, the user will interact with the items and the items will produce events in which you can respond based on user input.  
-* If you're coding in LUA, hen creating items, you can avoid setting the colors, they will be defaulted to the default menu color.  
+* If you're coding in LUA, when creating items, you can avoid setting the colors, they will be defaulted to the default menu color.  
 * Also in the `:function(something)` functions, if you don't send anything in you'll get the value in return.  
 Example:  
 Lua:

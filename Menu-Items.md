@@ -127,7 +127,7 @@ OnListSelected = function(menu, item, newindex)
 ***
 ## UIMenuDynamicListItem
 ![image](https://user-images.githubusercontent.com/4005518/162609798-658d1efa-1358-4f23-9747-1b3cee3c23fb.png)  
-This is a dynamic version of the ListItem where you don't give a predefined list inside, but the right item selected is given on runtime (Very handy when positioning object for example).  
+This is a dynamic version of the ListItem where you don't give a predefined list inside, but the right item selected is given on runtime (Very handy when positioning object for example or for very big lists where you can handle the right index by code and return the selected item here).  
 
 Called with:  
 C#:

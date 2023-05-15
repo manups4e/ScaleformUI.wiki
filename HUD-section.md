@@ -157,7 +157,7 @@ Lua (needs to be called every frame):
 ```lua
 :ShowFloatingHelpNotification(msg, coords)
 ```
-#### An example in Lua:
+#### An example in Lua
 ```lua
    local coords = GetEntityCoods(PlayerPedId())
    local duration = 3000 -- In milliseconds

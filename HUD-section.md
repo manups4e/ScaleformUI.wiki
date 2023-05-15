@@ -153,11 +153,26 @@ Called via:
 ```c#
 ShowFloatingHelpNotification(string msg, Vector3 coords, int time = -1)
 ```
-Lua:
+Lua (needs to be called every frame):
 ```lua
-:ShowFloatingHelpNotification(msg, coords, time)
+:ShowFloatingHelpNotification(msg, coords)
+```
+#### An example in Lua:
+```lua
+   local coords = GetEntityCoods(PlayerPedId())
+   local duration = 3000 -- In milliseconds
+
+    Citizen.CreateThread(function()
+        local display_notification = true
+        Citizen.SetTimeout(duration, function() display_notification = false end)
+        while display_notification do
+            Citizen.Wait(0)
+            Notifications:ShowFloatingHelpNotification("This message will be removed in 3 seconds", coords)
+        end
+    end)
 ```
 ***
+
 ### Stats Notification
 This notification is used to show the advancement in a specific skill, can be something going forwards or backwards.  
 ![image](https://user-images.githubusercontent.com/4005518/162587660-1e896e5d-7cbb-45b7-8f07-c2f95565819a.png)  

@@ -30,7 +30,7 @@ List<InstructionalButton> buttons = new List<InstructionalButton>()
 	new InstructionalButton(InputGroup.INPUTGROUP_CURSOR_SCROLL, "Scroll text", PadCheck.Keyboard)
 	// cannot make difference between controller / keyboard here in 1 line because we are using the InputGroup for keyboard
 };
-ScaleformUI.Scaleforms.InstructionalButtons.SetInstructionalButtons(buttons);
+ScaleformUI.InstructionalButtons.SetInstructionalButtons(buttons);
 
 ```
 Lua:

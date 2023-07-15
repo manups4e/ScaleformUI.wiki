@@ -30,7 +30,7 @@ List<InstructionalButton> buttons = new List<InstructionalButton>()
 	new InstructionalButton(InputGroup.INPUTGROUP_CURSOR_SCROLL, "Scroll text", PadCheck.Keyboard)
 	// cannot make difference between controller / keyboard here in 1 line because we are using the InputGroup for keyboard
 };
-ScaleformUI.InstructionalButtons.SetInstructionalButtons(buttons);
+ScaleformUI.Scaleforms.InstructionalButtons.SetInstructionalButtons(buttons);
 
 ```
 Lua:
@@ -48,7 +48,7 @@ local buttons = {
 	InstructionalButton.New("Scroll text", 1, -1, -1, "INPUTGROUP_CURSOR_SCROLL")
 	-- cannot make difference between controller / keyboard here in 1 line because we are using the InputGroup for keyboard
 }
-Scaleforms.InstructionalButtons:SetInstructionalButtons(buttons)
+ScaleformUI.Scaleforms.InstructionalButtons:SetInstructionalButtons(buttons)
 ```
 The InstructionalButton can be filtered, setting 1 or more controls for controller / keyboard separately and can handle InputGroups, using the padcheck the control selected will be shown only if the player is using one of the 2 input methods.
 ***

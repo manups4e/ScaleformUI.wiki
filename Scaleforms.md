@@ -259,13 +259,13 @@ Lua
 ```lua
 :Start(number, hudColour, countdownAudioName, countdownAudioRef, goAudioName, goAudioRef)
 ---Starts the countdown
----@param number number? - The number to start the countdown from
----@param hudColour number? - The hud colour to use for the countdown
----@param countdownAudioName string? - The audio name to play for each number
----@param countdownAudioRef string? - The audio ref to play for each number
----@param goAudioName string? - The audio name to play when the countdown is finished
----@param goAudioRef string? - The audio ref to play when the countdown is finished
----@return promise
+@param number number? - The number to start the countdown from
+@param hudColour number? - The hud colour to use for the countdown
+@param countdownAudioName string? - The audio name to play for each number
+@param countdownAudioRef string? - The audio ref to play for each number
+@param goAudioName string? - The audio name to play when the countdown is finished
+@param goAudioRef string? - The audio ref to play when the countdown is finished
+@return promise
 -- consider that:
   if number == nil then number = 3 end
   if hudColour == nil then hudColour = 18 end
@@ -555,27 +555,27 @@ JobSelectionCard(string title, string description, string txd, string txn, int r
 ```
 Lua
 ```lua
----@param title string
----@param description string
----@param txd string
----@param txn string
----@param rpMult number
----@param cashMult number
----@param icon JobSelectionCardIcon
----@param iconColor Colours
----@param apMultiplier number
----@param details table<MissionDetailsItem>
+@param title string
+@param description string
+@param txd string
+@param txn string
+@param rpMult number
+@param cashMult number
+@param icon JobSelectionCardIcon
+@param iconColor Colours
+@param apMultiplier number
+@param details table<MissionDetailsItem>
 JobSelectionCard.New(title, description, txd, txn, rpMult, cashMult, icon, iconColor, apMultiplier, details)
----@field public Title string
----@field public Description string
----@field public Txd string
----@field public Txn string
----@field public RpMultiplier number
----@field public CashMultiplier number
----@field public Icon JobSelectionCardIcon
----@field public IconColor Colours
----@field public ApMultiplier number
----@field public Details table<MissionDetailsItem> -- not more than 4!!
+@field public Title string
+@field public Description string
+@field public Txd string
+@field public Txn string
+@field public RpMultiplier number
+@field public CashMultiplier number
+@field public Icon JobSelectionCardIcon
+@field public IconColor Colours
+@field public ApMultiplier number
+@field public Details table<MissionDetailsItem> -- not more than 4!!
 ```
 ### JobSelectionButton
 
@@ -589,14 +589,14 @@ JobSelectionButton(string text, string description, List<MissionDetailsItem> det
 ```
 Lua
 ```lua
----@param title string
----@param description string
----@param details table<MissionDetailsItem>
+@param title string
+@param description string
+@param details table<MissionDetailsItem>
 JobSelectionButton.New(title, description, details)
----@field public Text string
----@field public Description string
----@field public Details table<MissionDetailsItem> -- NOT MORE THAN 5
----@field public OnButtonPressed fun(self: JobSelectionButton)
+@field public Text string
+@field public Description string
+@field public Details table<MissionDetailsItem> -- NOT MORE THAN 5
+@field public OnButtonPressed fun(self: JobSelectionButton)
 ```
 ### MissionDetailsItem
 
@@ -613,26 +613,57 @@ MissionDetailsItem(string textLeft, string textRight, JobIcon icon, HudColor ico
 ```
 Lua
 ```lua
----@param textLeft string
----@param textRight string
----@param seperator boolean
----@param icon JobIcon
----@param iconColor Colours
----@param tick boolean
+@param textLeft string
+@param textRight string
+@param seperator boolean
+@param icon JobIcon
+@param iconColor Colours
+@param tick boolean
 MissionDetailsItem.New(textLeft, textRight, seperator, icon, iconColor, tick)
 
----@field public Type number
----@field public TextLeft string
----@field public TextRight string
----@field public Icon JobIcon
----@field public IconColor Colours
----@field public Tick boolean
+@field public Type number
+@field public TextLeft string
+@field public TextRight string
+@field public Icon JobIcon
+@field public IconColor Colours
+@field public Tick boolean
 ```
 ***
+## Rankbar
+![image](https://github.com/manups4e/ScaleformUI/assets/4005518/92dab93d-b602-42e3-b8c2-302f26b190e8)
 
+the Rankbar feature is located in  
+C#:  
+```c#
+ScaleformUI.RankBarInstance
+```  
+Lua:  
+```lua
+ScaleformUI.Scaleforms.RankbarHandler
+```
 
+Methods available for C#:  
+```c#
+HudColor Color // Set the color of the Rank Bar when displayed
+void SetScores(int limitStart, int limitEnd, int previousValue, int currentValue, int currentRank) // Shows the rank bar
+/// <param name="limitStart">Floor value of experience e.g. 0</param>
+/// <param name="limitEnd">Ceiling value of experience e.g. 800</param>
+/// <param name="previousValue">Previous Experience value </param>
+/// <param name="currentValue">New Experience value</param>
+/// <param name="currentRank">Current rank</param>
+void Remove()
+void OverrideAnimationSpeed(int speed = 1000)
+void OverrideOnscreenDuration(int duration = 4000)
+```
 
-
+Functions available for Lua:
+```lua
+@field public SetScores fun(limitStart:number, limitEnd:number, previousValue:number, currentValue:number, currentRank:number):nil
+@field public SetColour fun(rankBarColor:number):nil
+@field public Remove fun():nil
+@field public OverrideAnimationSpeed fun(speed:number):nil
+@field public OverrideOnscreenDuration fun(duration:number):nil
+```
 
 
 

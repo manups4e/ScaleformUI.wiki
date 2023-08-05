@@ -37,7 +37,7 @@ I personally suggest the **second option** for 2 main reasons: the first is that
 **Now for the fun part.**
 ## How do i make a menu?  
 
-You can create a menu by using the UIMenu class, this is the main class that handles the menu and all the items the menu contains. UIMenu is also the same for the sub-menus, the menus that are inside the same menu.  
+You can create a menu by using the UIMenu class, this is the main class that handles the menu and all the items the menu contains.
 Once the menu is declared you need to add items to it, there are different types of items, 
 * UIMenuItem
 * UIMenuListItem

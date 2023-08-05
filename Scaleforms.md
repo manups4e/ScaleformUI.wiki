@@ -193,7 +193,8 @@ void RemoveOverlayFromMinimap(int overlayId) // removes the selected overlay fro
 ```
 Lua:
 ```lua
-:AddOverlayToMinimap(textureDict, textureName, x, y, width, height, alpha, centered) --  values set to -1 are ignored, if centered is false, texture pivot center will be on its Top-Left corner [textureDict, textureName, x, y MUST BE GIVEN]
+:AddOverlayToMinimap(textureDict, textureName, x, y, width, height, alpha, centered) --  values set to -1 are ignored, if centered is false texture pivot center will be on its Top-Left corner
+-- [x, y, width, height are floats, values cannot be integers!], [textureDict, textureName, x, y MUST BE GIVEN]
 :RemoveOverlayFromMinimap(overlayId) -- removes the selected overlay from the minimap
 ```
 ***

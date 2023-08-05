@@ -56,7 +56,6 @@ The InstructionalButton can be filtered, setting 1 or more controls for controll
 Back to the Instructional Buttons let's see what this baby can do:  
 C#:
 ```c#
-Enabled // true / false, if enabled, will show the instructional buttons right away.
 IsSaving // used to check if the saving notification is showing (the one with the rotating circle)
 SetInstructionalButtons(List<InstructionalButton> buttons)
 RemoveInstructionalButtons(List<InstructionalButton> buttons)
@@ -68,7 +67,6 @@ AddSavingText(LoadingSpinnerType spinnerType, string text, int time)
 ```
 Lua:
 ```lua
-:Enabled(bool) -- true / false, if enabled, will show the instructional buttons right away. (if nothing is given, it returns if it's enabled)
 .IsSaving // used to check if the saving notification is showing (the one with the rotating circle)
 SetInstructionalButtons(buttons)
 AddInstructionalButton(button)

@@ -19,3 +19,29 @@ Lua:
 ```lua
 MenuPool = MenuPool.New()
 ```
+
+MenuPool can be used for these functions:  
+C#:
+```c#
+Add(UIMenu menu)
+Add(TabView pauseMenu)
+AddSubMenu(UIMenu menu, string text)
+AddSubMenu(UIMenu menu, string text, PointF offset)
+AddSubMenu(UIMenu menu, string text, string description) // the most used as usually all submenus inherit the parentMenu properties.
+AddSubMenu(UIMenu menu, string text, string description, PointF offset)
+ProcessMenus()
+CloseAllMenus()
+bool IsAnyMenuOpen
+bool IsAnyPauseMenuOpen
+```
+Lua:
+```lua
+:AddSubMenu(Menu, Text, Description, KeepPosition, KeepBanner)
+:Add(Menu)
+:AddPauseMenu(Menu)
+:ProcessControl()
+:Draw()
+:CloseAllMenus()
+:IsAnyMenuOpen() // return bool
+:IsAnyPauseMenuOpen() // return bool
+```

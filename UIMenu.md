@@ -3,12 +3,12 @@ UIMenu is the NativeUI main class, it creates the base menu for you to add items
 C#
 ```c#
 UIMenu mainMenu = new UIMenu("Banner Title", "SUBTITLE", new PointF(0, 0));
-MenuPool.Add(mainMenu); // (deprecated after The Gary update)
+MenuPool.Add(mainMenu); // (deprecated after The Gary release v4)
 ```
 Lua:
 ```lua
 local mainMenu = UIMenu.New("Banner Title", "SUBTITLE", 0, 0)
-MenuPool:Add(mainMenu) -- (deprecated after The Gary update)
+MenuPool:Add(mainMenu) -- (deprecated after The Gary release v4)
 ```
 ## UIMenu
 ![image](https://user-images.githubusercontent.com/4005518/162590980-a84456c2-5aee-4481-a3f3-3626752f74ce.png)  
@@ -19,25 +19,27 @@ It controls everything.. 👀
 It is created like this:  
 C#:
 ```c#
-public UIMenu(string title, string subtitle, bool glare = false, bool alternativeTitle = false)
-public UIMenu(string title, string subtitle, PointF offset, bool glare = false, bool alternativeTitle = false)
-public UIMenu(string title, string subtitle, PointF offset, KeyValuePair<string, string> customBanner, bool glare = false, bool alternativeTitle = false)
-public UIMenu(string title, string subtitle, PointF offset, string spriteLibrary, string spriteName, bool glare = false, bool alternativeTitle = false)
+public UIMenu(string title, string subtitle, bool glare = false, bool alternativeTitle = false, float fadingTime = 0.1f)
+public UIMenu(string title, string subtitle, PointF offset, bool glare = false, bool alternativeTitle = false, float fadingTime = 0.1f)
+public UIMenu(string title, string subtitle, PointF offset, KeyValuePair<string, string> customBanner, bool glare = false, bool alternativeTitle = false, float fadingTime = 0.1f)
+public UIMenu(string title, string subtitle, PointF offset, string spriteLibrary, string spriteName, bool glare = false, bool alternativeTitle = false, float fadingTime = 0.1f)
 ```
 Lua:
 ```lua
-UIMenu.New(Title, Subtitle, X, Y, glare, txtDictionary, txtName, alternativeTitle)
+UIMenu.New(Title, Subtitle, X, Y, glare, txtDictionary, txtName, alternativeTitle, fadingTime)
 ```
 
 What can i do with it?  
 These are some of the main things you can do with it:  
 C#:
 ```c#
-bool MouseControlsEnabled // true to use mouse / false to dic
-bool EnableAnimation // enable / disable the scrolling animation
-MenuAnimationType AnimationType // what scrolling animation you want it to do?
-bool MouseWheelControlEnabled
+bool MouseControlsEnabled // true to use mouse 
+bool EnableAnimation // enable / disable the scrolling animation (deprecated)
+MenuAnimationType AnimationType // what scrolling animation you want it to do? 
+bool MouseWheelControlEnabled // true to enable the mouse wheel to scroll the menu
 int MaxItemsOnScreen // the number of item to see on the screen before the scrolling kicks in.
+ItemFont DescriptionFont // the font that will be used to draw the description text (default ScaleformFonts.CHALET_LONDON_NINETEENSIXTY)
+ScrollingType ScrollingType // how the menu will be scrolled (CLASSIC, PAGINATED, ENDLESS)
 AddItem(UIMenuItem item) // adds an item to the menu
 RemoveItemAt(int index) // removes an item by its index
 RemoveItem(UIMenuItem item) // removes an item
@@ -72,6 +74,8 @@ Lua:
 :MaxItemsOnScreen(max) -- the number of item to see on the screen before the scrolling kicks in.
 :AnimationEnabled(enable) -- enable / disable the scrolling animation
 :AnimationType(animType) -- what scrolling animation you want it to do?
+:DescriptionFont(font) -- the font that will be used to draw the description text (default ScaleformFonts.CHALET_LONDON_NINETEENSIXTY)
+:ScrollingType(type) -- how the menu will be scrolled (CLASSIC, PAGINATED, ENDLESS)
 :CurrentSelection(value) -- sets or returns the current selection in menu
 :AddWindow(Window) -- Adds a windows to the menu
 :RemoveWindowAt(Index) -- removes the window at index

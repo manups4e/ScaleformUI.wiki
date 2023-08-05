@@ -311,5 +311,3 @@ Lua:
 :AddItem(newitem)
 :RemoveItemAt(index)
 ```
-## H2
-###  H3

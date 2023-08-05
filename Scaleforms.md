@@ -143,7 +143,7 @@ ShowBusySpinner(spinnerType, text, time)
 ***
 ## PopupWarning
 ![image](https://user-images.githubusercontent.com/4005518/162582803-87963fe6-7ea2-4ef4-896a-65a579f755b3.png)
-***
+
 The Warning screen is a customizable screen that can be updated on the go and is compatible with instructionalButtons to make the user decide the action he/she/they wants to make.
 
 It is located in:  

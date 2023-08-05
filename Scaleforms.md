@@ -11,7 +11,6 @@ Lua:
 ```lua
 ScaleformUI.Scaleforms.BigMessageInstance
 ```
-***
 
 Methods available for C#:  
 ```c#
@@ -40,7 +39,7 @@ ShowMpWastedMessage(msg, subtitle, time)
 ***
 ## MediumMessage
 ![image](https://user-images.githubusercontent.com/4005518/162582501-cd80a049-21ff-477e-b567-84b8fb477188.png)
-***
+
 Located in:  
 C#:  
 ```c#
@@ -51,7 +50,7 @@ Lua:
 ```lua
 ScaleformUI.Scaleforms.MidMessageInstance
 ```
-***
+
 At the moment this scaleform consists of only 1 function  
 C#:
 ```c#
@@ -65,7 +64,7 @@ ShowColoredShard(msg, desc, textColor, useDarkerShard, useCondensedShard, time)
 ***
 ## InstructionalButtons
 ![image](https://user-images.githubusercontent.com/4005518/162583983-be7a6a7d-c976-4258-9aea-c5e03d15c514.png)
-***
+
 The instructional buttons are used to guide the player while using the menus but they can be used for whatever reason (one of them is the saving notification). It's located in:  
 C#:
 ```c#
@@ -75,7 +74,7 @@ Lua:
 ```lua
 ScaleformUI.Scaleforms.InstructionalButtons
 ```
-***
+
 Before showing what and how this scaleform performs, we need to look at one more component to make it work, an `InstructionalButton` must be declared for each control the developer wants to add or remove.
 
 the InstructionalButton can be created in a list in c# or in a table in lua and then the list/table can be added via the instructionalButtons's SetInstructionalButtons function.
@@ -117,7 +116,6 @@ local buttons = {
 ScaleformUI.Scaleforms.InstructionalButtons:SetInstructionalButtons(buttons)
 ```
 The InstructionalButton can be filtered, setting 1 or more controls for controller / keyboard separately and can handle InputGroups, using the padcheck the control selected will be shown only if the player is using one of the 2 input methods.
-***
 
 Back to the Instructional Buttons let's see what this baby can do:  
 C#:
@@ -155,7 +153,6 @@ Lua:
 ```lua
 ScaleformUI.Scaleforms.Warning
 ```
-***
 Its functions consist of:  
 C#
 ```c#
@@ -173,3 +170,4 @@ UpdateWarning(title, subtitle, prompt, errorMsg, warningType)
 Dispose() -- used to stop showing the Warning
 OnButtonPressed = function(button) end -- function called if one of the instructional buttons available are pressed while the warning is showing
 ```
+***

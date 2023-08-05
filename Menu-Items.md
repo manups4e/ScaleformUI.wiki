@@ -20,13 +20,13 @@ To know the colors available check https://docs.fivem.net/docs/game-references/h
 Called via:
 C#:
 ```c#
-public UIMenuItem(string text)
-public UIMenuItem(string text, string description)
-public UIMenuItem(string text, uint descriptionHash)
-public UIMenuItem(string text, string description, HudColor mainColor, HudColor highlightColor)
-public UIMenuItem(string text, uint descriptionHash, HudColor mainColor, HudColor highlightColor)
-public UIMenuItem(string text, string description, HudColor color, HudColor highlightColor, HudColor textColor, HudColor highlightedTextColor)
-public UIMenuItem(string text, uint descriptionHash, HudColor color, HudColor highlightColor, HudColor textColor, HudColor highlightedTextColor)
+public UIMenuItem(string text);
+public UIMenuItem(string text, string description);
+public UIMenuItem(string text, uint descriptionHash);
+public UIMenuItem(string text, string description, HudColor mainColor, HudColor highlightColor);
+public UIMenuItem(string text, uint descriptionHash, HudColor mainColor, HudColor highlightColor);
+public UIMenuItem(string text, string description, HudColor color, HudColor highlightColor, HudColor textColor, HudColor highlightedTextColor);
+public UIMenuItem(string text, uint descriptionHash, HudColor color, HudColor highlightColor, HudColor textColor, HudColor highlightedTextColor);
 ```
 Lua:
 ```lua

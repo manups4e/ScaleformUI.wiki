@@ -171,3 +171,31 @@ Dispose() -- used to stop showing the Warning
 OnButtonPressed = function(button) end -- function called if one of the instructional buttons available are pressed while the warning is showing
 ```
 ***
+## MinimapOverlays
+![image](https://github.com/manups4e/ScaleformUI/assets/4005518/3f1dbc73-da73-4c8c-813e-cae8c92f96d8)
+
+Let's add as many overlays (textures) as you want to the ingame Map and Minimap, useful for custom maps!
+
+It is located in:  
+C#:  
+```c#
+ScaleformUI.MinimapOverlays
+```
+Lua:
+```lua
+ScaleformUI.Scaleforms.MinimapOverlays
+```
+Its functions consist of:  
+C#:
+```c#
+static async Task<int> AddOverlayToMinimap(string textureDict, string textureName, float x, float y, float width = -1, float height = -1, int alpha = -1, bool centered = false) // values set to -1 are ignored, if centered is false, texture pivot center will be on its Top-Left corner
+void RemoveOverlayFromMinimap(int overlayId) // removes the selected overlay from the minimap
+```
+Lua:
+```lua
+:AddOverlayToMinimap(textureDict, textureName, x, y, width, height, alpha, centered) --  values set to -1 are ignored, if centered is false, texture pivot center will be on its Top-Left corner [textureDict, textureName, x, y MUST BE GIVEN]
+:RemoveOverlayFromMinimap(overlayId) -- removes the selected overlay from the minimap
+```
+***
+
+

@@ -390,7 +390,7 @@ UIMenuSeparatorItem(string title, bool jumpable)
 ```
 Lua:
 ```lua
-UIMenuSeperatorItem.New(Text, jumpable , mainColor, highlightColor, textColor, highlightedTextColor)
+UIMenuSeparatorItem.New(Text, jumpable , mainColor, highlightColor, textColor, highlightedTextColor)
 ```
 ***
 # Panels and Side Panels

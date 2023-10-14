@@ -71,6 +71,7 @@ MenuStateChangeEvent OnMenuStateChanged(UIMenu oldMenu, UIMenu newMenu, MenuStat
 Lua:
 
 ```lua
+:MouseControlsEnabled(bool) -- true to use mouse
 :MaxItemsOnScreen(max) -- the number of item to see on the screen before the scrolling kicks in.
 :AnimationEnabled(enable) -- enable / disable the scrolling animation
 :AnimationType(animType) -- what scrolling animation you want it to do?

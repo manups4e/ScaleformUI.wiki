@@ -129,6 +129,7 @@ RemoveInstructionalButton(InstructionalButton button)
 RemoveInstructionalButton(int button)
 ClearButtonList()
 AddSavingText(LoadingSpinnerType spinnerType, string text, int time)
+HideSavingText()
 ```
 Lua:
 ```lua
@@ -138,6 +139,7 @@ AddInstructionalButton(button)
 RemoveInstructionalButton(button)
 ClearButtonList()
 ShowBusySpinner(spinnerType, text, time)
+HideBusySpinner()
 ```
 ***
 ## PopupWarning

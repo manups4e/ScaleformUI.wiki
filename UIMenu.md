@@ -202,7 +202,7 @@ Activated = function(menu)
 ## UIMenuListItem
 ![image](https://user-images.githubusercontent.com/4005518/162609041-3d969294-4208-47fa-887e-3a9c3fb6b34b.png)  
 The second item you'll learn is the List item. In this you specify a list of items and the menu will scroll the items going left/right.  
-This item has 2 events, `OnListChanged` called everytime the user goes left/right and `OnListSelected` called when the user press return on this item.  
+This item has 2 events, `OnListChang` called everytime the user goes left/right and `OnListSelect` called when the user press return on this item.  
 The item inherits all the UIMenuItem functions and adds some of his.
 Called with:  
 
@@ -227,8 +227,8 @@ List<object> Items { get; }
 ChangeList(List<dynamic> list, int index)
 SetRightBadge(BadgeIcon badge) // NOT AVAILABLE WILL THROW EXCEPTION
 SetRightLabel(string text) // NOT AVAILABLE WILL THROW EXCEPTION
-OnListChanged(UIMenuListItem item, int index)
-OnListSelected(UIMenuListItem item, int index)
+OnListChange(UIMenuListItem item, int index)
+OnListSelect(UIMenuListItem item, int index)
 ```
 Lua:
 ```lua
@@ -237,8 +237,8 @@ Lua:
 :RightBadge() -- NOT AVAILABLE WILL PRINT AN ERROR
 :RightLabel() -- NOT AVAILABLE WILL PRINT AN ERROR
 :ChangeList(list)
-OnListChanged = function(menu, item, newindex)
-OnListSelected = function(menu, item, newindex)
+OnListChang = function(menu, item, newindex)
+OnListSelect = function(menu, item, newindex)
 ```
 ***
 ## UIMenuDynamicListItem

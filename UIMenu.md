@@ -237,7 +237,7 @@ Lua:
 :RightBadge() -- NOT AVAILABLE WILL PRINT AN ERROR
 :RightLabel() -- NOT AVAILABLE WILL PRINT AN ERROR
 :ChangeList(list)
-OnListChang = function(menu, item, newindex)
+OnListChange = function(menu, item, newindex)
 OnListSelect = function(menu, item, newindex)
 ```
 ***
